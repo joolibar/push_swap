@@ -1,0 +1,54 @@
+# Prerequisites & Dependencies
+*.d
+
+# Object Files & Directories
+*.o
+*.ko
+*.obj
+*.elf
+obj/
+lib/obj/
+
+# Libraries & Archives
+*.lib
+*.a
+*.la
+*.lo
+lib/lib.a
+
+# Executables
+*.exe
+*.out
+*.app
+push_swap
+checker
+
+# Debug & Symbol Files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.dwo
+core
+core.*
+vgcore.*
+
+# OS Metadata & System Garbage
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+*.code-workspace
+.idea/
+.history/
+*.swp
+*.swo
+*~
